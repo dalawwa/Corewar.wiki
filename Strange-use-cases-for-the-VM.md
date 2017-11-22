@@ -2,6 +2,8 @@ Here we reference strange use cases and how Zaz's VM reacts to them.
 
 
 ./corewar -d without numeric argument afterward  
+./corewar -d 10 -d 15 ...  
+./corewar (-d | -s | -v) over/underflow  
 ./corewar --d N  
 ./corewar -d Negative number  
 ./corewar any order of arguments (flags can be in any order, remains to check whether .cor can come before flags)  
