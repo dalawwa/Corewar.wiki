@@ -10,4 +10,4 @@ Here we reference strange use cases and how Zaz's VM reacts to them.
 ./corewar with correct args but only 1 invalid file/name among other valid file/name   
 ./corewar with negative args. Apparently, the -v value is casted in char 
 
- ![Example negative -v](file:///Users/dalawwa/Desktop/Screen%20Shot%202017-12-13%20at%205.23.52%20PM.png)
+[example](file:///Users/dalawwa/Desktop/Screen%20Shot%202017-12-13%20at%205.23.52%20PM.png)
